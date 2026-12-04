@@ -34,6 +34,7 @@ The root directory contains the following layout:
 ├── run_analysis.py                 # Standalone tabular analysis runner
 ├── run_pipeline.py                 # Master orchestrator (recomputation, tests, figures, LaTeX)
 ├── verify_reader.py                # Independent streaming SAX cell audit verifier
+├── classify_hours.py               # Reproduces the derived whole-hour classification (Table 19) from results/resource_hourly.csv.gz
 └── README.md
 
 ---
@@ -55,3 +56,9 @@ From the project root directory, install required dependencies using Python 3.11
 
 ```bash
 python -m pip install -r requirements.txt
+
+
+## Versions
+
+- `v1.0.0`: state of the analytical engine at thesis submission.
+- `v1.0.1`: adds `classify_hours.py`, which reproduces the corrected whole-hour classification (Table 19) from `results/resource_hourly.csv.gz`. Run from the project root: `python classify_hours.py`.
