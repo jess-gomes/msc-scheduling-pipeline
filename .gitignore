@@ -30,4 +30,7 @@ Thumbs.db
 # Confidential raw input datasets
 input/production_order*
 input/ProductDetail*
-*.xlsx
+*.xlsxreexecution*/
+demo_*/
+run_*/
+teste_erro/
